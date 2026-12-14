@@ -23,7 +23,7 @@ I also build AI tools for delay analysis.
 
 [Profile](/profile/) · [Analytics and AI](/analytics/) · [Teaching and speaking](/speaking/)
 
-<hr>
+<hr style="clear: both">
 
 <div class="row align-items-center">
   <div class="col-sm-3 col-5">
