@@ -19,6 +19,6 @@ nav_order: 3
 
 ## Short biography
 
-Rade Bajic is a civil engineer and delay expert with 18 years in international infrastructure. He leads the delay and quantum team at the head office of STRABAG SE in Vienna. Since 2017 he has given delay evidence in international arbitration, in court and before dispute adjudication boards. He also builds AI tools for delay analysis.
+Rade Bajic is a civil engineer and delay and quantum expert with 18 years in international infrastructure. He leads the delay and quantum team at the head office of STRABAG SE in Vienna. Since 2017 he has given expert evidence in international arbitration, in court and before dispute adjudication boards. He also builds AI tools for delay analysis.
 
 Contact: [{{ site.email }}](mailto:{{ site.email }})

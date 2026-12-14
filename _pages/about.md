@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Delay expert. Vienna.
+subtitle: Delay and quantum expert. Vienna.
 
 profile:
   align: right
@@ -15,7 +15,7 @@ selected_papers: false
 social: true
 ---
 
-Civil engineer and delay expert, 18 years in international infrastructure.
+Civil engineer and delay and quantum expert, 18 years in international infrastructure.
 
 I lead the delay and quantum team at the head office of STRABAG SE in Vienna. Since 2017 I have given expert evidence in international arbitration, in court and before dispute boards.
 
