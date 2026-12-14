@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Testifying delay and quantum expert. Construction disputes. Vienna.
+subtitle: Delay and quantum expert in construction disputes. Vienna.
 
 profile:
   align: right
@@ -15,14 +15,21 @@ selected_papers: false
 social: true
 ---
 
-I give expert evidence on delay and quantum in construction disputes, and I lead the forensic delay and quantum team at the head office of STRABAG SE in Vienna.
+I am a civil engineer with 18 years in international infrastructure, much of it spent on one question asked in two ways: what delayed the project, and what the delay cost. I began on site and in project planning, and since 2015 I have worked at the head office of STRABAG SE in Vienna, where I lead the team that prepares and directs delay and quantum evidence for the group's international disputes.
 
-I have been cross-examined, and questioned concurrently with the opposing expert, in ICC arbitration. My evidence before a Dispute Adjudication Board has been accepted in full on three occasions. Behind that are 18 years on major infrastructure: tunnels, motorways, railways, metro, dams and hydropower, marine works and buildings, under FIDIC, NEC and PSSCOC contracts.
+Since 2018 I have also given that evidence myself. I have been appointed as delay expert in ICC arbitration, where I was cross-examined and gave concurrent evidence with the opposing expert, and I have given evidence to a Dispute Adjudication Board on three occasions. I have led in-house and external experts through six international arbitrations and more than twenty adjudications, working with counsel on what the programme and the contemporaneous record can sustain.
 
-I also build the tools. I completed the Master of Science in Analytics at Georgia Tech in 2026, alongside my work, and I design and test AI tooling for dispute evidence: reading programmes, linking correspondence and keeping track of what an analysis relied on. My interest is in AI-assisted analysis that an expert can explain, declare and defend under cross-examination.
+My current work is on the use of machine learning and language models in that analysis. Having completed a Master of Science in Analytics at Georgia Tech in 2026, I design and test tooling that reads programmes and correspondence at the scale of a modern disclosure exercise, with one requirement above the others: that the expert who relies on it can explain it, declare it and defend it in cross-examination.
 
-#### Outside work
+A fuller account is on the [profile](/profile/) page; my work on [analytics and AI](/analytics/) and on [teaching and speaking](/speaking/) is described separately.
 
-Husband. Father. Yellow Jacket. "Good" cook.
+<hr>
 
-<img src="{{ '/assets/img/personal.jpg' | relative_url }}" alt="Rade Bajic hiking" class="img-fluid rounded z-depth-1" style="max-width: 260px">
+<div class="row align-items-center">
+  <div class="col-sm-3 col-5">
+    <img src="{{ '/assets/img/personal.jpg' | relative_url }}" alt="Rade Bajic in the mountains with his daughter" class="img-fluid rounded z-depth-1">
+  </div>
+  <div class="col-sm-9 col-7">
+    <p class="mb-0">Away from work: husband, father, Yellow Jacket and "good" cook, most often found somewhere uphill.</p>
+  </div>
+</div>

@@ -10,7 +10,7 @@ nav: false
 
 **Contact:** [{{ site.email }}](mailto:{{ site.email }})
 
-**Purpose:** personal professional website with information about the owner's work in construction disputes and analytics.
+**Purpose:** a personal professional website describing the owner's work in construction disputes and analytics.
 
 **Views:** everything on this site is my own view and does not represent the views of my employer or of any client.
 

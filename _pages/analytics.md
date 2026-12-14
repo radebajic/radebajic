@@ -2,35 +2,17 @@
 layout: page
 permalink: /analytics/
 title: analytics and AI
-description: Tooling for dispute evidence, built to be explained and tested.
+description: Machine learning and language models in forensic delay analysis.
 nav: true
 nav_order: 2
 ---
 
-## The problem
+A large construction dispute now produces tens of thousands of documents and dozens of programme updates, and the expert is expected to have found the events that matter, tied them to the programme and kept a record of everything the opinion relied on. Courts and arbitral institutions have begun to add a further expectation: that an expert who uses artificial intelligence in that work can declare it and explain it.
 
-A large construction dispute produces tens of thousands of documents and dozens of programme updates. The expert has to find the events that matter, tie them to the programme, and be able to show afterwards exactly what the analysis relied on. Courts and arbitral bodies now also expect experts to declare and explain any use of AI.
+My work in this area is on tooling for the factual stage of a delay analysis: taking stock of a disclosure set and reporting what is missing from it, reading and comparing Primavera P6 programme updates, linking each letter to the correspondence it answers, and flagging material that may be privileged before anyone relies on it. The opinion on method and causation remains the expert's; the tooling is there so that the record under that opinion is complete and can be reproduced.
 
-## What I work on
+I hold such tools to the standard I would expect to be held to as a witness. Acceptance criteria are fixed before the work starts, the rate at which relevant material is missed is measured alongside the rate at which it is found, and results are compared with and without the tool and reported when they are negative. Much of the software is written by AI coding agents to my specification, which I then review and test.
 
-Tools that:
+The examples I publish use public or synthetic data. Nothing on this site is drawn from a client or employer matter.
 
-- take stock of every document in a disclosure set and report what is missing;
-- read Primavera P6 programmes and compare updates;
-- link each letter to the letters it answers;
-- flag material that may be privileged before anyone relies on it;
-- keep a record of which documents an analysis used.
-
-## How I test it
-
-- Fixed acceptance tests written before the work starts.
-- Measured miss rates, not only hit rates.
-- Benchmarks with and without the tool, reported even when the result is negative.
-
-I direct AI coding agents to build much of this software, and I specify, review and test what they produce.
-
-All examples on this site use public or synthetic data. Nothing here comes from a client or employer matter.
-
-## Background
-
-Master of Science in Analytics, Georgia Institute of Technology (2023 to 2026): optimisation, machine learning, deep learning, reinforcement learning and big data.
+This work builds on the Master of Science in Analytics that I completed at the Georgia Institute of Technology in 2026, with coursework in optimisation, machine learning, deep learning, reinforcement learning and large-scale data processing.
