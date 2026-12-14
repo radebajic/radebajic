@@ -11,7 +11,7 @@ Rade Bajic is a civil engineer with 18 years of experience in international infr
 
 He has given written and oral evidence as delay expert in ICC arbitration, including cross-examination and concurrent evidence ("hot-tubbing") with the opposing expert, and has prepared joint statements of experts. He has given evidence to a Dispute Adjudication Board on three occasions. His appointments to date have been made through CML Construction Services GmbH while he has been employed in the STRABAG group, a fact stated in each report; his duty in each has been to the tribunal.
 
-Beyond his own appointments he has led in-house and external expert teams through six international arbitrations and more than twenty adjudications, and has prepared the case assessments on which decisions to pursue or settle a dispute were taken. His analysis covers extension of time, prolongation and disruption and the quantum that follows from them, using time impact, windows and as-planned against as-built methods under the FIDIC 1999 and 2017 forms, NEC3 and NEC4, and the Singapore PSSCOC.
+Beyond his own appointments he has led in-house and external expert teams through six international arbitrations and more than twenty adjudications. His analysis covers extension of time, prolongation and disruption and the quantum that follows from them, using time impact, windows and as-planned against as-built methods under the FIDIC 1999 and 2017 forms, NEC3 and NEC4, and the Singapore PSSCOC.
 
 His project experience includes tunnelling by TBM and NATM, motorways, railways and metro, dams and hydropower, marine works, water treatment and buildings.
 

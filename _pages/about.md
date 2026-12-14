@@ -27,9 +27,9 @@ A fuller account is on the [profile](/profile/) page; my work on [analytics and 
 
 <div class="row align-items-center">
   <div class="col-sm-3 col-5">
-    <img src="{{ '/assets/img/personal.jpg' | relative_url }}" alt="Rade Bajic in the mountains with his daughter" class="img-fluid rounded z-depth-1">
+    <img src="{{ '/assets/img/personal.jpg' | relative_url }}" alt="Rade Bajic in the mountains" class="img-fluid rounded z-depth-1">
   </div>
   <div class="col-sm-9 col-7">
-    <p class="mb-0">Away from work: husband, father, Yellow Jacket and "good" cook, most often found somewhere uphill.</p>
+    <p class="mb-0">Away from work: husband, father, Yellow Jacket, hiker and "good" cook.</p>
   </div>
 </div>
