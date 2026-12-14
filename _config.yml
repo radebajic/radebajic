@@ -8,19 +8,19 @@ middle_name:
 last_name: Bajic
 email: email@radebajic.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal page.
+  Rade Bajic, testifying delay and quantum expert in construction disputes, Vienna.
 footer_text:
 #   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 #   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 #   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: academic-website, portfolio-website, data-science, data-analytics, schedule-management, delay-expert, delay-analysis, construction-disputes # add your own keywords or leave empty
+keywords: delay-expert, quantum-expert, expert-witness, construction-disputes, forensic-delay-analysis, FIDIC, arbitration, analytics # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: Ö # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://radebajic.github.io # the base hostname & protocol for your site
+url: https://radebajic.com # the base hostname & protocol for your site
 baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
-impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
+impressum_path: /legal/ # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 
 # -----------------------------------------------------------------------------
@@ -82,7 +82,7 @@ github_username: radebajic # your GitHub user name
 gitlab_username: # your GitLab user name
 ieee_id: # your ieeexplore.ieee.org/author/id
 inspirehep_id: #1010907 # Inspire HEP author ID
-instagram_id: padniminamach # your instagram id
+instagram_id: # your instagram id
 kaggle_id: # your kaggle id
 keybase_username: # your keybase user name
 lastfm_id: # your lastfm id
@@ -132,7 +132,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: Projects, Data, and Life # blog_name will be displayed in your blog page
+blog_name: Notes # blog_name will be displayed in your blog page
 blog_description: 
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
@@ -199,7 +199,7 @@ collections:
     permalink: /:collection/:title/
 
 announcements:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -639,12 +639,6 @@ jsonresume:
   - profiles
   - work
   - education
-  - publications
-  - projects
-  - volunteer
-  - awards
   - certificates
   - skills
   - languages
-  - interests
-  - references

@@ -2,28 +2,30 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='/cv'>Affiliations</a>. Husband. Father. Analyst. Yellow Jacket. "Good" Cook.
-#Address. Contacts. Motto. Etc.
+subtitle: Testifying delay and quantum expert. Construction disputes. Vienna.
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: # phone, adress, other contacts
+  image_circular: false
+  more_info:
 
-news: false # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+news: false
+selected_papers: false
+social: true
 ---
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
+I give expert evidence on delay and quantum in construction disputes, and I lead the forensic delay and quantum team at the head office of STRABAG SE in Vienna.
 
-I'm a civil engineer with a real passion for bringing order to complex projects, especially when it comes to scheduling, delay analysis, and navigating the ins and outs of FIDIC contracts. Over the years, I've found that the combination of technical expertise and a clear, straightforward approach helps me make sense of even the most complicated challenges.
+I have been cross-examined, and questioned concurrently with the opposing expert, in ICC arbitration. My evidence before a Dispute Adjudication Board has been accepted in full on three occasions. Behind that are 18 years on major infrastructure: tunnels, motorways, railways, metro, dams and hydropower, marine works and buildings, under FIDIC, NEC and PSSCOC contracts.
 
-Currently, I’m working on my third master’s degree — this time in Data Analytics at Georgia Tech. Yes, you read that right: third! At 41, I’m still driven to keep learning, especially in using data to solve real-world problems. It’s fascinating to see how data analysis can sharpen decision-making. Keeping an eye on ML.
+I also build the tools. I completed the Master of Science in Analytics at Georgia Tech in 2026, alongside my work, and I design and test AI tooling for dispute evidence: reading programmes, linking correspondence and keeping track of what an analysis relied on. My interest is in AI-assisted analysis that an expert can explain, declare and defend under cross-examination.
 
-As a father of two girls, I’m constantly learning that communication is key — whether it’s explaining why bedtimes matter or guiding a project team through a complex delay scenario. My goal is to break down concepts in a way that makes sense to everyone involved, enabling smart decisions and smooth progress.
+|                    |                                                                |
+| ------------------ | -------------------------------------------------------------- |
+| **18 years**       | in major international infrastructure                          |
+| **6 arbitrations** | international arbitrations in which I led the expert team      |
+| **20+**            | adjudications and dispute board proceedings                    |
+| **80+ seminars**   | delivered on FIDIC, forensic delay analysis and quantum        |
 
-<!-- Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically. -->
-
-<!-- Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+More: [expert evidence](/expert-evidence/), [analytics and AI](/analytics/), [teaching and speaking](/speaking/), [CV](/cv/).

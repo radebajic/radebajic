@@ -1,8 +1,8 @@
 ---
 layout: post
-title: Gant Chart in Python
+title: Gantt Chart in Python
 date: 20241014 18:01:00
-description: making customizable gant chart in python using matplotlib
+description: making a customizable Gantt chart in Python using matplotlib
 tags: schedule code python
 categories: visualization
 featured: true
