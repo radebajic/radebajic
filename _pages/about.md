@@ -21,13 +21,8 @@ I have been cross-examined, and questioned concurrently with the opposing expert
 
 I also build the tools. I completed the Master of Science in Analytics at Georgia Tech in 2026, alongside my work, and I design and test AI tooling for dispute evidence: reading programmes, linking correspondence and keeping track of what an analysis relied on. My interest is in AI-assisted analysis that an expert can explain, declare and defend under cross-examination.
 
-|                    |                                                                |
-| ------------------ | -------------------------------------------------------------- |
-| **18 years**       | in major international infrastructure                          |
-| **6 arbitrations** | international arbitrations in which I led the expert team      |
-| **20+**            | adjudications and dispute board proceedings                    |
-| **80+ seminars**   | delivered on FIDIC, forensic delay analysis and quantum        |
+#### Outside work
 
-<br>
+Husband. Father. Yellow Jacket. "Good" cook.
 
-More: [expert evidence](/expert-evidence/), [analytics and AI](/analytics/), [teaching and speaking](/speaking/), [CV](/cv/).
+<img src="{{ '/assets/img/personal.jpg' | relative_url }}" alt="Rade Bajic hiking" class="img-fluid rounded z-depth-1" style="max-width: 260px">

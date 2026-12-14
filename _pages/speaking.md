@@ -9,8 +9,8 @@ nav_order: 3
 
 ## Teaching
 
-- More than 80 seminars delivered in Austria, Germany, the United Kingdom, South-East Europe and the Middle East: over 40 on FIDIC 1999 and 2017, over 25 on forensic delay analysis and over 15 on quantum.
-- Lecturer in contract management, claims and forensic delay analysis at FH Campus Wien (University of Applied Sciences, Vienna).
+- Seminars on FIDIC 1999 and 2017, forensic delay analysis and quantum, delivered in Austria, Germany, the United Kingdom, South-East Europe and the Middle East.
+- Guest lectures on contract management, claims and forensic delay analysis at FH Campus Wien (University of Applied Sciences, Vienna).
 
 ## Professional contribution
 
