@@ -17,4 +17,8 @@ During the drafting of the FIDIC 2017 Red and Yellow Books I served as a friendl
 | ---- | ------------------------------------------------------ | ----------------------------------- |
 | 2025 | AI in Dispute Avoidance: A Delay Analyst's Perspective | Global EPC Project Management Forum |
 
+## Biography for organisers
+
+Rade Bajic is a civil engineer with 18 years in international infrastructure and a testifying expert on delay and quantum in construction disputes. At the head office of STRABAG SE in Vienna he leads the team that prepares and directs delay and quantum evidence for the group's international disputes. He has given evidence in ICC arbitration, including under cross-examination and in concurrent evidence, and before a Dispute Adjudication Board, and has led expert teams through six international arbitrations. He holds a Master of Science in Analytics from Georgia Tech and works on AI-assisted delay analysis that an expert can explain and defend.
+
 Invitations to speak or teach are welcome at [{{ site.email }}](mailto:{{ site.email }}).

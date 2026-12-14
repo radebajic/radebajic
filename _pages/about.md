@@ -21,7 +21,7 @@ Since 2018 I have also given that evidence myself. I have been appointed as dela
 
 My current work is on the use of machine learning and language models in that analysis. Having completed a Master of Science in Analytics at Georgia Tech in 2026, I design and test tooling that reads programmes and correspondence at the scale of a modern disclosure exercise, with one requirement above the others: that the expert who relies on it can explain it, declare it and defend it in cross-examination.
 
-A fuller account is on the [profile](/profile/) page; my work on [analytics and AI](/analytics/) and on [teaching and speaking](/speaking/) is described separately.
+A fuller account is on the [profile](/profile/) page; my work on [analytics and AI](/analytics/) and on [teaching and speaking](/speaking/) is described separately. This is a personal website and expresses the views of neither my employer nor any client.
 
 <hr>
 

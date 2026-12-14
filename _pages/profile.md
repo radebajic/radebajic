@@ -31,4 +31,6 @@ He holds a Master of Science in Analytics from the Georgia Institute of Technolo
 | Pumped-storage hydropower       | Claim                      | Delay and disruption analysis of pandemic impacts                           |
 | Port expansion                  | Engineer's determination   | Retrospective delay analysis                                                |
 
+<br>
+
 Client names and details are withheld for confidentiality. A full curriculum vitae is available on request from [{{ site.email }}](mailto:{{ site.email }}).
