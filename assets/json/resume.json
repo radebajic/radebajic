@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Rade Bajic",
-    "label": "Delay and quantum expert, construction disputes",
+    "label": "Delay and quantum expert",
     "image": "",
     "email": "email@radebajic.com",
     "url": "https://radebajic.com",
-    "summary": "Civil engineer with 18 years in international infrastructure and a testifying expert on delay and quantum. Leads the team at the head office of STRABAG SE that prepares and directs delay and quantum evidence for the group's international disputes; cross-examined in ICC arbitration.",
+    "summary": "Civil engineer and testifying expert on delay and quantum, 18 years in international infrastructure. Leads the delay and quantum team at the head office of STRABAG SE in Vienna.",
     "location": {
       "city": "Vienna",
       "countryCode": "AT"
@@ -27,11 +27,10 @@
       "endDate": "Present",
       "summary": "Head-office disputes, claims and planning-risk function for the group's international infrastructure projects.",
       "highlights": [
-        "Leads the planners, delay analysts and quantum experts who support the group's ICC arbitrations, dispute board proceedings and mediations.",
-        "Has led in-house and external expert teams through six international arbitrations and more than twenty adjudications, setting claim and entitlement strategy with external counsel under FIDIC, NEC and PSSCOC forms.",
-        "Testifying expert since 2018, appointed through CML Construction Services GmbH: written and oral evidence in ICC arbitration, including cross-examination and concurrent evidence, and evidence to a Dispute Adjudication Board.",
-        "Holds the budget for arbitrations and for the experts' development, training and software; technical lead for the group's claim experts.",
-        "Develops analytics and AI tooling for time-risk review and for dispute-risk and causation analysis."
+        "Lead the planners, delay analysts and quantum experts on ICC arbitrations, dispute boards and mediations.",
+        "Led in-house and external experts through six international arbitrations and more than twenty adjudications.",
+        "Testifying expert since 2018, appointed through CML Construction Services GmbH.",
+        "Budget holder for arbitrations and for the experts' training and software."
       ]
     },
     {
