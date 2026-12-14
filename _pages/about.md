@@ -2,34 +2,28 @@
 layout: about
 title: about
 permalink: /
-subtitle: Delay expert. Vienna.
+subtitle: <a href='/cv'>Affiliations</a>. Husband. Father. Analyst. Yellow Jacket. "Good" Cook.
+#Address. Contacts. Motto. Etc.
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false
-  more_info:
+  image_circular: false # crops the image to make it circular
+  more_info: # phone, adress, other contacts
 
-news: false
-selected_papers: false
-social: true
+news: false # includes a list of news items
+selected_papers: false # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
 ---
 
-Civil engineer and delay expert, 18 years in international infrastructure.
+<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
 
-I lead the delay and quantum team at the head office of STRABAG SE in Vienna. Since 2017 I have given expert evidence in international arbitration, in court and before dispute boards.
+I'm a civil engineer with a real passion for bringing order to complex projects, especially when it comes to scheduling, delay analysis, and navigating the ins and outs of FIDIC contracts. Over the years, I've found that the combination of technical expertise and a clear, straightforward approach helps me make sense of even the most complicated challenges.
 
-I also build AI tools for delay analysis.
+Currently, I’m working on my third master’s degree — this time in Data Analytics at Georgia Tech. Yes, you read that right: third! At 41, I’m still driven to keep learning, especially in using data to solve real-world problems. It’s fascinating to see how data analysis can sharpen decision-making. Keeping an eye on ML.
 
-[Profile](/profile/) · [Analytics and AI](/analytics/) · [Teaching and speaking](/speaking/)
+As a father of two girls, I’m constantly learning that communication is key — whether it’s explaining why bedtimes matter or guiding a project team through a complex delay scenario. My goal is to break down concepts in a way that makes sense to everyone involved, enabling smart decisions and smooth progress.
 
-<hr style="clear: both">
+<!-- Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically. -->
 
-<div class="row align-items-center">
-  <div class="col-sm-3 col-5">
-    <img src="{{ '/assets/img/personal.jpg' | relative_url }}" alt="Rade Bajic in the mountains" class="img-fluid rounded z-depth-1">
-  </div>
-  <div class="col-sm-9 col-7">
-    <p class="mb-0">Away from work: husband, father, Yellow Jacket, hiker and "good" cook.</p>
-  </div>
-</div>
+<!-- Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
