@@ -28,4 +28,6 @@ I also build the tools. I completed the Master of Science in Analytics at Georgi
 | **20+**            | adjudications and dispute board proceedings                    |
 | **80+ seminars**   | delivered on FIDIC, forensic delay analysis and quantum        |
 
+<br>
+
 More: [expert evidence](/expert-evidence/), [analytics and AI](/analytics/), [teaching and speaking](/speaking/), [CV](/cv/).
